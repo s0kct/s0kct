@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" font-family="Menlo,Consolas,monospace">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1b2433"/></linearGradient></defs>
+<rect width="1200" height="230" rx="18" fill="url(#g)"/>
+<circle cx="34" cy="32" r="8" fill="#ff5f57"/><circle cx="60" cy="32" r="8" fill="#febc2e"/><circle cx="86" cy="32" r="8" fill="#28c840"/>
+<text x="600" y="100" text-anchor="middle" font-size="96" font-weight="bold" fill="#f0f6fc">s0kct</text>
+<text x="600" y="150" text-anchor="middle" font-size="32" fill="#58a6ff">Stop Omong Kosong Campur Tipu</text>
+<rect x="400" y="168" width="400" height="2" fill="#30363d"/>
+<text x="600" y="204" text-anchor="middle" font-size="19" fill="#8b949e">Independent Software Development · System Engineering · Kernel Engineering</text>
+</svg>
